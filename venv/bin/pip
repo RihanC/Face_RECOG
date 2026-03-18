@@ -1,6 +1,4 @@
-#!/bin/sh
-'''exec' "/Users/rihanchougule/Documents/Face Recog/venv/bin/python3" "$0" "$@"
-' '''
+#!/Users/rihanchougule/Documents/FaceRecog/venv/bin/python3
 # -*- coding: utf-8 -*-
 import re
 import sys

@@ -38,7 +38,7 @@ deactivate () {
 # unset irrelevant variables
 deactivate nondestructive
 
-VIRTUAL_ENV="/Users/rihanchougule/Documents/Face Recog/venv"
+VIRTUAL_ENV="/Users/rihanchougule/Documents/FaceRecog/venv"
 export VIRTUAL_ENV
 
 _OLD_VIRTUAL_PATH="$PATH"
